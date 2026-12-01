@@ -1,0 +1,20 @@
+{
+  "name": "@bluemangoo/maple-mono-web",
+  "version": "1.0.0",
+  "description": "Maple Mono (subsetted) fonts. Variable fonts version.",
+  "keywords": [
+    "maple",
+    "font",
+    "variable",
+    "webfont",
+    "woff2"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bluemangoo/maple-mono-web.git"
+  },
+  "main": "./lib/MapleMono.min.css",
+  "style": "./lib/MapleMono.min.css",
+  "license": "OFL-1.1",
+  "author": "Bluemangoo"
+}
